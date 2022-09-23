@@ -21,3 +21,6 @@
 # redstone repeater
 ![image](https://user-images.githubusercontent.com/110728131/192049287-6c6b27de-bcc6-487c-98c2-a1fdfefb4e5c.png)
 
+# shulker box
+![image](https://user-images.githubusercontent.com/110728131/192049403-79692b80-4da5-4348-aac3-43067ad8a577.png)
+
