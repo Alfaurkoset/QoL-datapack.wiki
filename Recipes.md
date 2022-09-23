@@ -29,3 +29,10 @@
 
 # dispenser from dropper
 ![image](https://user-images.githubusercontent.com/110728131/192049908-be849c58-d7f9-419d-9a31-a7dceb95855b.png)
+
+# chest in minecart
+![image](https://user-images.githubusercontent.com/110728131/192050033-ba732d06-1875-4c2c-ae5a-1d059dd7db55.png)
+
+# bulk chests
+![image](https://user-images.githubusercontent.com/110728131/192050065-287b74d9-9152-4348-9f29-36d2c0a38a94.png)
+
