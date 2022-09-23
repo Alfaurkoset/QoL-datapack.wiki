@@ -5,8 +5,8 @@
 # Testing
 *enter description for pics*
 
-![image_2022-09-23_224316642](https://user-images.githubusercontent.com/110728131/192045250-d083a6e4-83d2-4ab2-8805-2db58567707b.png)
-
+#bulk torches
+![image](https://user-images.githubusercontent.com/110728131/192047836-3c1686f0-4b49-446f-a9cd-045e943258e5.png)
 
 # torch
 ![image](https://user-images.githubusercontent.com/110728131/192047727-206377ce-ac5e-42ee-ae0a-7826566cc033.png)
