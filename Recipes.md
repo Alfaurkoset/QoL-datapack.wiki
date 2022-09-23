@@ -6,7 +6,7 @@
 *enter description for pics*
 
 
-#bulk torches
+# bulk torches
 ![image](https://user-images.githubusercontent.com/110728131/192047836-3c1686f0-4b49-446f-a9cd-045e943258e5.png)
 
 # torch
