@@ -16,7 +16,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192047836-3c1686f0-4b49-446f-a9cd-045e943258e5.png)
 
 # chest in minecart
-*enter description for pics* <br/>
+*and a chest in a minecart for obvious reasons* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192050033-ba732d06-1875-4c2c-ae5a-1d059dd7db55.png)
 
 # dispenser from dropper
