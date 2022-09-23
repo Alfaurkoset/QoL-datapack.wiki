@@ -14,3 +14,6 @@
 
 # bulk sticks
 ![image](https://user-images.githubusercontent.com/110728131/192048033-bb12c7e4-a9ac-47fb-8c24-ea1e50d4b8b3.png)
+
+# paper
+![image](https://user-images.githubusercontent.com/110728131/192049208-ec08e034-f073-4046-8530-021a8c870237.png)
