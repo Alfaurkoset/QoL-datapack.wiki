@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192048033-bb12c7e4-a9ac-47fb-8c24-ea1e50d4b8b3.png)
 
 # bulked torches
-*ah, here's the purpose, to make torches of course!* <br/>
+*anyway, make a bunch of torches without sticks this time* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192047836-3c1686f0-4b49-446f-a9cd-045e943258e5.png)
 
 # chest in minecart
@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192050033-ba732d06-1875-4c2c-ae5a-1d059dd7db55.png)
 
 # dispenser from dropper
-*enter description for pics* <br/>
+*ah, here's the purpose, to make a dropper of course!* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049908-be849c58-d7f9-419d-9a31-a7dceb95855b.png)
 
 # flint
