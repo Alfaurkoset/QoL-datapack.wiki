@@ -20,7 +20,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192050033-ba732d06-1875-4c2c-ae5a-1d059dd7db55.png)
 
 # dispenser from dropper
-*ah, here's the purpose to the sticks, to make a dispenser of course!* <br/>
+*ah, here's the purpose for the sticks, to make a dispenser of course!* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049908-be849c58-d7f9-419d-9a31-a7dceb95855b.png)
 
 # flint
