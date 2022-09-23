@@ -8,7 +8,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192050065-287b74d9-9152-4348-9f29-36d2c0a38a94.png)
 
 # bulked sticks
-\*generates many sticks for beating purposes,, I mean- what?* <br/>
+\*generates many sticks for beating purposes* ..I mean- what? <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192048033-bb12c7e4-a9ac-47fb-8c24-ea1e50d4b8b3.png)
 
 # bulked torches
