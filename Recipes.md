@@ -6,14 +6,18 @@
 *enter description for pics*
 
 
-# bulk torches
+
+# chests in bulk
+![image](https://user-images.githubusercontent.com/110728131/192050065-287b74d9-9152-4348-9f29-36d2c0a38a94.png)
+
+# sticks in bulk
+![image](https://user-images.githubusercontent.com/110728131/192048033-bb12c7e4-a9ac-47fb-8c24-ea1e50d4b8b3.png)
+
+# torches in bulk
 ![image](https://user-images.githubusercontent.com/110728131/192047836-3c1686f0-4b49-446f-a9cd-045e943258e5.png)
 
 # torch
 ![image](https://user-images.githubusercontent.com/110728131/192047727-206377ce-ac5e-42ee-ae0a-7826566cc033.png)
-
-# bulk sticks
-![image](https://user-images.githubusercontent.com/110728131/192048033-bb12c7e4-a9ac-47fb-8c24-ea1e50d4b8b3.png)
 
 # paper
 ![image](https://user-images.githubusercontent.com/110728131/192049208-ec08e034-f073-4046-8530-021a8c870237.png)
@@ -33,6 +37,4 @@
 # chest in minecart
 ![image](https://user-images.githubusercontent.com/110728131/192050033-ba732d06-1875-4c2c-ae5a-1d059dd7db55.png)
 
-# bulk chests
-![image](https://user-images.githubusercontent.com/110728131/192050065-287b74d9-9152-4348-9f29-36d2c0a38a94.png)
 
