@@ -18,6 +18,6 @@
 # paper
 ![image](https://user-images.githubusercontent.com/110728131/192049208-ec08e034-f073-4046-8530-021a8c870237.png)
 
-# repeater
+# redstone repeater
 ![image](https://user-images.githubusercontent.com/110728131/192049287-6c6b27de-bcc6-487c-98c2-a1fdfefb4e5c.png)
 
