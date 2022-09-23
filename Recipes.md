@@ -5,7 +5,6 @@
 
 # bulked chests
 *enter description for pics*
-
 ![image](https://user-images.githubusercontent.com/110728131/192050065-287b74d9-9152-4348-9f29-36d2c0a38a94.png)
 
 # bulked sticks
