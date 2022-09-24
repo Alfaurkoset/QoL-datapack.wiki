@@ -32,11 +32,11 @@
 ![image](https://user-images.githubusercontent.com/110728131/192049208-ec08e034-f073-4046-8530-021a8c870237.png)
 
 # redstone repeater
-*enter description for pics* <br/>
+*I care about your mental wellbeing so much, that now - you don't even need to separately craft the torches for this one! :D* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049287-6c6b27de-bcc6-487c-98c2-a1fdfefb4e5c.png)
 
 # shulker box
-*enter description for pics* <br/>
+*ah.. this seems to have the same case as the sugar cane.. I'm sure this one is doing fine too, it's not our fault, I promise* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049403-79692b80-4da5-4348-aac3-43067ad8a577.png)
 
 # torch
