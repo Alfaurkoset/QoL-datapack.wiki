@@ -39,7 +39,3 @@
 *ah.. this seems to have the same case as the sugar cane.. I'm sure this one is doing fine too, it's not our fault, I promise* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049403-79692b80-4da5-4348-aac3-43067ad8a577.png)
 
-# torch
-*enter description for pics* <br/>
-![image](https://user-images.githubusercontent.com/110728131/192047727-206377ce-ac5e-42ee-ae0a-7826566cc033.png)
-
