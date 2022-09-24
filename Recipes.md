@@ -28,7 +28,7 @@
 ![image](https://user-images.githubusercontent.com/110728131/192049718-19721a2c-7d69-4718-b73e-da5b16b3952b.png)
 
 # paper
-*enter description for pics* <br/>
+*This is just the usual, but the sugar cane got anxious to see what it would turn into, so it bunched up in the opposite corner,, we'll talk to them, I promise.* <br/>
 ![image](https://user-images.githubusercontent.com/110728131/192049208-ec08e034-f073-4046-8530-021a8c870237.png)
 
 # redstone repeater
