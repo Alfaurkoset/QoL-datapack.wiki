@@ -1,5 +1,5 @@
 > Most of our Quality of Life features are in the form of crafting recipes.
-> Many of these are actually from modded Minecraft, and (at least most of) these just make sense to be included in Minecraft.
+> Many of these are actually from modded Minecraft, and (at least most of) these just make sense to be included.
 
 
 
